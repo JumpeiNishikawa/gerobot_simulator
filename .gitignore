@@ -1,0 +1,40 @@
+# Build
+build/
+_build/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.pyd
+*.exp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data (keep directory structure)
+data/sample_logs/*
+data/exported_logs/*
+!data/sample_logs/.gitkeep
+!data/exported_logs/.gitkeep
+
+# Claude Code
+.claude/
